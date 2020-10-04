@@ -9,3 +9,7 @@
     * Kali 2020.3
     * OpenSUSE Tumbleweed
     * OpenSUSE Leap
+
+## Create
+**nice-utils.sh**
+    * It installs git, node.js, pm2, bashtop, ranger
